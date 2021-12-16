@@ -131,7 +131,7 @@ Membuat tampilan UI yang berbeda akan lebih user friendly karena player dapat me
  
 4.2	Activity Diagram
  
-![](https://drive.google.com/file/d/1Ncltrih5LERSTgszdWv--3_duwQ151SA/view?usp=sharing)
+![](https://drive.google.com/file/d/1Ncltrih5LERSTgszdWv--3_duwQ151SA/view)
 
 
 
