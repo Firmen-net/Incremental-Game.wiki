@@ -127,11 +127,11 @@ Membuat tampilan UI yang berbeda akan lebih user friendly karena player dapat me
 
 4	Technical Design
 4.1	Class Diagram
-
+![](https://github.com/Firmen-net/Incremental-Game.wiki.git)
  
 4.2	Activity Diagram
  
-
+![](https://drive.google.com/file/d/1Ncltrih5LERSTgszdWv--3_duwQ151SA/view?usp=sharing)
 
 
 
